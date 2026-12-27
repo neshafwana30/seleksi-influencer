@@ -1,0 +1,11 @@
+perbandingan,spearman,kendall,lima_besar_berubah,irisan_lima_besar
+Utama: rata-rata vs median,0.8975546975546975,0.7809523809523811,2,3
+Biner: rata-rata vs median,0.8980694980694982,0.7809523809523811,2,3
+Hanya Positif: rata-rata vs median,0.9037323037323038,0.7873015873015874,1,4
+Tanpa C1: rata-rata vs median,0.8980694980694982,0.7809523809523811,2,3
+Median: Utama vs Biner,0.9997425997425998,0.996825396825397,0,5
+Median: Utama vs Hanya Positif,0.9837837837837838,0.9206349206349207,0,5
+Median: Utama vs Tanpa C1,0.9997425997425998,0.996825396825397,0,5
+Median: Biner vs Hanya Positif,0.9822393822393823,0.9174603174603175,0,5
+Median: Biner vs Tanpa C1,1.0,1.0,0,5
+Median: Hanya Positif vs Tanpa C1,0.9822393822393823,0.9174603174603175,0,5

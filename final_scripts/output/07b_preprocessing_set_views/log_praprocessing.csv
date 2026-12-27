@@ -1,0 +1,7 @@
+langkah,sebelum,sesudah,dibuang,total_awal,total_dibersihkan,total_akhir
+0. Data mentah,24463,24463,0,24463,0,24463
+1. Komentar kosong,24463,24463,0,24463,0,24463
+"2. Hapus URL/mention, jadi kosong",24463,24362,101,24463,101,24362
+3. Duplikat (video+akun+teks sama),24362,24176,186,24463,287,24176
+4. Tanpa huruf (emoji/tanda baca saja),24176,23391,785,24463,1072,23391
+5. Kurang dari 2 kata,23391,22538,853,24463,1925,22538
